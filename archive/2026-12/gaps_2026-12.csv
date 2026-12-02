@@ -1,0 +1,2 @@
+date,sector,registration,aircraft_type,flight_number,after_utc,before_utc,hole_min,rotation_id,neighbour_flights,status
+2026-12-02,BJM-EBB,5X-EQU,CRJ9,,2026-12-02T15:07:39Z,2026-12-02T16:28:49Z,81,5X-EQU-20261202,UR200 UR201 UR380 UR381 UR360 UR361,fetchable
