@@ -1,18 +1,18 @@
 # Uganda Airlines — December 2026
 
 Flight log in [AeroRoutes](https://www.aeroroutes.com/) notation, rebuilt from the
-month's Flightradar24 track exports (`archive/2026-12/tracks/`, 165 files).
+month's Flightradar24 track exports (`archive/2026-12/tracks/`, 189 files).
 
 | field | value |
 |---|---|
 | operator | Uganda Airlines (UR / UGD) |
-| period | 01DEC26 – 07DEC26 (part month, 7 days) |
-| flights | 148 |
-| airborne | 275 h 11 min |
-| distance flown | 178,515 km (complete tracks only) |
-| track coverage | 138 of 148 flights end to end |
+| period | 01DEC26 – 08DEC26 (part month, 8 days) |
+| flights | 169 |
+| airborne | 315 h 55 min |
+| distance flown | 199,780 km (complete tracks only) |
+| track coverage | 156 of 169 flights end to end |
 | city pairs | 34 directional / 18 undirected |
-| rotations | 36 (2 with an untracked hop) |
+| rotations | 40 (2 with an untracked hop) |
 | airframes | 5X-EQU, 5X-KDP, 5X-KOB, 5X-NIL, ET-AOU, ET-APL |
 | types | A338, B738, B788, CRJ9 |
 
@@ -40,31 +40,31 @@ is logged under the date it departed, local time.
 ET841 ADD1028 – 1217FIH B788 5
 
 **Bujumbura – Entebbe**  
-*eff 01DEC26* 6 weekly CRJ900  
-UR361 BJM1713 – 1904EBB CRJ9 234567
+*eff 01DEC26* 1 daily CRJ900  
+UR361 BJM1713 – 1904EBB CRJ9 1234567
 
 **Dar es Salaam – Entebbe**  
-*eff 01DEC26* 6 weekly CRJ900  
-UR321 DAR0829 – 0957EBB CRJ9 36
+*eff 01DEC26* 1 daily CRJ900  
+UR321 DAR0829 – 0957EBB CRJ9 136
 UR323 DAR2300 – 0029(+1)EBB CRJ9 2457
 
 **Entebbe – Bujumbura**  
-*eff 01DEC26* 6 weekly CRJ900  
-UR360 EBB1632 – 1616BJM CRJ9 234567
+*eff 01DEC26* 1 daily CRJ900  
+UR360 EBB1632 – 1616BJM CRJ9 1234567
 
 **Entebbe – Dar es Salaam**  
-*eff 01DEC26* 6 weekly CRJ900  
-UR320 EBB0556 – 0722DAR CRJ9 36
+*eff 01DEC26* 1 daily CRJ900  
+UR320 EBB0556 – 0722DAR CRJ9 136
 UR322 EBB2030 – 2230DAR CRJ9 2457
 
 **Entebbe – Harare**  
-*eff 03DEC26* 1 weekly 737-800  
-UR722 EBB1553 – 1736HRE B738 4
+*eff 03DEC26* 2 weekly 737-800  
+UR722 EBB1553 – 1736HRE B738 24
 
 **Entebbe – Johannesburg**  
 *eff 01DEC26* 1 daily 737-800 / CRJ900  
 UR710 EBB0830 – 1145JNB B738 1356
-UR712 EBB2158 – 0046(+1)JNB B738 247
+UR712 EBB2158 – 0046(+1)JNB B738 1247
 
 **Entebbe – Juba**  
 *eff 01DEC26* 1 daily CRJ900  
@@ -107,7 +107,7 @@ UR430 EBB2025 – 0605(+1)BOM A338 36
 *eff 01DEC26* 1 daily CRJ900  
 UR200 EBB0815 – 0902NBO CRJ9 1234567
 UR202 EBB1244 – 1330NBO CRJ9 1247
-UR204 EBB2216 – 2303NBO CRJ9 234567
+UR204 EBB2216 – 2303NBO CRJ9 1234567
 
 **Entebbe – Zanzibar**  
 *eff 02DEC26* 3 weekly CRJ900  
@@ -125,12 +125,12 @@ UR722 HRE1854 – 1934LUN B738 4
 **Johannesburg – Entebbe**  
 *eff 01DEC26* 5 weekly 737-800 / CRJ900 / A330-800  
 5XNIL JNB0727 – 1159EBB A338 2
-UR711 JNB1440 – 1921EBB B738 356
-UR713 JNB0219 – 0651EBB CRJ9 1235
+UR711 JNB1440 – 1921EBB B738 1356
+UR713 JNB0219 – 0651EBB B738 1235
 
 **Juba – Entebbe**  
-*eff 01DEC26* 6 weekly CRJ900  
-UR123 JUB1535 – 1722EBB CRJ9 234567
+*eff 01DEC26* 1 daily CRJ900  
+UR123 JUB1535 – 1722EBB CRJ9 1234567
 
 **Kigali – Entebbe**  
 *eff 01DEC26* 1 daily CRJ900  
@@ -177,8 +177,8 @@ UR431 BOM1049 – 1414EBB A338 47
 **Nairobi – Entebbe**  
 *eff 01DEC26* 1 daily CRJ900  
 UR201 NBO1019 – 1105EBB CRJ9 1234567
-UR203 NBO1442 – 1529EBB CRJ9 247
-UR205 NBO0010 – 0056EBB CRJ9 34567
+UR203 NBO1442 – 1529EBB CRJ9 1247
+UR205 NBO0010 – 0056EBB CRJ9 134567
 
 **Zanzibar – Kilimanjaro**  
 *eff 02DEC26* 3 weekly CRJ900  
@@ -188,22 +188,22 @@ UR334 ZNZ1429 – 1507JRO CRJ9 357
 
 | route | flights | weekly | equipment | great-circle km | median air min |
 |---|---|---|---|---|---|
-| EBB-NBO | 17 | 7 | CRJ900 | 521 | 46 |
-| NBO-EBB | 16 | 7 | CRJ900 | 521 | 46 |
-| JNB-EBB | 8 | 5 | 737-800 / CRJ900 / A330-800 | 2946 | 222 |
-| EBB-KGL | 7 | 7 | CRJ900 | 340 | 33 |
-| KGL-EBB | 7 | 7 | CRJ900 | 340 | 34 |
+| EBB-NBO | 20 | 7 | CRJ900 | 521 | 46 |
+| NBO-EBB | 20 | 7 | CRJ900 | 521 | 46 |
+| JNB-EBB | 10 | 5 | 737-800 / CRJ900 / A330-800 | 2946 | 222 |
+| EBB-KGL | 8 | 7 | CRJ900 | 340 | 32 |
+| KGL-EBB | 8 | 7 | CRJ900 | 340 | 34 |
+| EBB-BJM | 8 | 7 | CRJ900 | 511 | 44 |
+| EBB-JNB | 8 | 7 | 737-800 / CRJ900 | 2946 | 251 |
 | EBB-JUB | 7 | 7 | CRJ900 | 545 | 51 |
-| EBB-BJM | 7 | 6 | CRJ900 | 511 | 45 |
-| EBB-JNB | 7 | 7 | 737-800 / CRJ900 | 2946 | 255 |
-| JUB-EBB | 6 | 6 | CRJ900 | 545 | 47 |
-| BJM-EBB | 6 | 6 | CRJ900 | 511 | 50 |
-| EBB-DAR | 6 | 6 | CRJ900 | 1074 | 88 |
-| DAR-EBB | 6 | 6 | CRJ900 | 1074 | 87 |
-| EBB-MGQ | 4 | 4 | CRJ900 | 1447 | 114 |
-| MGQ-EBB | 4 | 4 | CRJ900 | 1447 | 114 |
+| JUB-EBB | 7 | 7 | CRJ900 | 545 | 47 |
+| BJM-EBB | 7 | 7 | CRJ900 | 511 | 50 |
+| EBB-DAR | 7 | 7 | CRJ900 | 1074 | 88 |
+| DAR-EBB | 7 | 7 | CRJ900 | 1074 | 87 |
+| EBB-MGQ | 5 | 4 | CRJ900 | 1447 | 115 |
+| MGQ-EBB | 5 | 4 | CRJ900 | 1447 | 117 |
+| EBB-LGW | 4 | 3 | A330-800 | 6457 | 550 |
 | JRO-EBB | 4 | 3 | CRJ900 | 643 | 57 |
-| EBB-LGW | 3 | 3 | A330-800 | 6457 | 520 |
 | LGW-EBB | 3 | 3 | A330-800 | 6457 | 487 |
 | EBB-MBA | 3 | 3 | CRJ900 | 915 | 76 |
 | MBA-EBB | 3 | 3 | CRJ900 | 915 | 74 |
@@ -211,12 +211,12 @@ UR334 ZNZ1429 – 1507JRO CRJ9 357
 | ZNZ-JRO | 3 | 3 | CRJ900 | 391 | 37 |
 | EBB-BOM | 2 | 2 | A330-800 | 4890 | 402 |
 | BOM-EBB | 2 | 2 | A330-800 | 4890 | 358 |
+| EBB-HRE | 2 | 2 | 737-800 | 2004 | 162 |
 | EBB-LUN | 2 | 2 | 737-800 | 1765 | 144 |
 | LUN-HRE | 2 | 2 | 737-800 | 403 | 42 |
 | HRE-EBB | 2 | 2 | 737-800 | 2004 | 154 |
 | EBB-LOS | 1 | 1 | 737-800 | 3312 | 255 |
 | LOS-EBB | 1 | 1 | 737-800 | 3312 | 250 |
-| EBB-HRE | 1 | 1 | 737-800 | 2004 | 164 |
 | HRE-LUN | 1 | 1 | 737-800 | 403 | 41 |
 | LUN-EBB | 1 | 1 | 737-800 | 1765 | 140 |
 | ADD-FIH | 1 | 1 | B788 | 2985 | 229 |
@@ -225,8 +225,8 @@ UR334 ZNZ1429 – 1507JRO CRJ9 357
 
 ## Rotations
 
-A rotation is one airframe's day of flying, its legs chained in order: 36 this
-month, 34 with every sector of the chain in the record. In the 2 below, the
+A rotation is one airframe's day of flying, its legs chained in order: 40 this
+month, 38 with every sector of the chain in the record. In the 2 below, the
 aircraft puts down at one airport and is next heard from at another, so it
 must have flown a sector the movement board does not hold — 1 such hops. They
 are kept in place rather than dropped, so a rotation reads from its first
@@ -251,10 +251,10 @@ ground — so the airport is shown and the sector is not claimed.
 
 ## Track coverage
 
-10 of the 148 flights have a track that covers only part of
+13 of the 169 flights have a track that covers only part of
 the flight: the export starts after take-off, stops in the cruise, or both.
 They are still logged — the flight happened and its days are not in doubt.
-The route comes from the flight record; the times come from the movement board's actual times (1 flights) and the board's scheduled times (9 flights).
+The route comes from the flight record; the times come from the movement board's actual times (1 flights) and the board's scheduled times (12 flights).
 
 | flight | date | logged as | times from | what the track covers |
 |---|---|---|---|---|
@@ -268,3 +268,6 @@ The route comes from the flight record; the times come from the movement board's
 | UR320 | 2026-12-05 | EBB-DAR | board, scheduled | track stops 817 km short |
 | UR110 | 2026-12-06 | EBB-LGW | board, scheduled | track stops 5373 km short |
 | UR710 | 2026-12-07 | EBB-JNB | board, scheduled | track stops 363 km short |
+| UR520 | 2026-12-08 | EBB-MGQ | board, scheduled | track incomplete |
+| UR110 | 2026-12-08 | EBB-LGW | board, scheduled | track stops 3121 km short |
+| UR203 | 2026-12-08 | NBO-EBB | board, scheduled | track stops 136 km short |
