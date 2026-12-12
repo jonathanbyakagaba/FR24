@@ -691,9 +691,9 @@
       "tries": 1
     },
     "2026-12|HRE-LUN|2026-12-09T12:00|ET-APL": {
-      "at": "2026-12-11T16:57:33Z",
+      "at": "2026-12-12T15:56:16Z",
       "last": "left open \u2014 the record has no such flight",
-      "tries": 2
+      "tries": 3
     }
   },
   "months": {
@@ -702,51 +702,49 @@
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-11T16:57:34Z"
+      "swept": "2026-12-12T15:56:17Z"
     },
     "2026-07": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-11T16:57:34Z"
+      "swept": "2026-12-12T15:56:17Z"
     },
     "2026-08": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-11T16:57:34Z"
+      "swept": "2026-12-12T15:56:17Z"
     },
     "2026-09": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-11T16:57:34Z"
+      "swept": "2026-12-12T15:56:17Z"
     },
     "2026-10": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-11T16:57:34Z"
+      "swept": "2026-12-12T15:56:17Z"
     },
     "2026-11": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-11T16:57:34Z"
+      "swept": "2026-12-12T15:56:17Z"
     },
     "2026-12": {
       "closed_since": 0,
-      "open": 1,
-      "open_keys": [
-        "2026-12|HRE-LUN|2026-12-09T12:00|ET-APL"
-      ],
-      "parked": 0,
-      "swept": "2026-12-11T16:57:34Z"
+      "open": 0,
+      "open_keys": [],
+      "parked": 1,
+      "swept": "2026-12-12T15:56:17Z"
     }
   },
   "reach": {
@@ -756,10 +754,10 @@
   "totals": {
     "closed": 0,
     "no_icao": 0,
-    "open": 1,
+    "open": 0,
     "out_of_range": 0,
-    "parked": 0,
+    "parked": 1,
     "too_small": 147,
-    "updated": "2026-12-11T16:57:34Z"
+    "updated": "2026-12-12T15:56:17Z"
   }
 }
