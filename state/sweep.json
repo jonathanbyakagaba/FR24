@@ -691,7 +691,7 @@
       "tries": 1
     },
     "2026-12|EBB-KGL|2026-12-16T12:24|5X-KDP": {
-      "at": "2026-12-18T07:00:29Z",
+      "at": "2026-12-19T06:47:52Z",
       "last": "wrote a track, and the hole is still there",
       "tries": 1
     },
@@ -707,42 +707,42 @@
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-18T07:00:29Z"
+      "swept": "2026-12-19T06:47:52Z"
     },
     "2026-07": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-18T07:00:29Z"
+      "swept": "2026-12-19T06:47:52Z"
     },
     "2026-08": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-18T07:00:29Z"
+      "swept": "2026-12-19T06:47:52Z"
     },
     "2026-09": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-18T07:00:29Z"
+      "swept": "2026-12-19T06:47:52Z"
     },
     "2026-10": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-18T07:00:29Z"
+      "swept": "2026-12-19T06:47:52Z"
     },
     "2026-11": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2026-12-18T07:00:29Z"
+      "swept": "2026-12-19T06:47:52Z"
     },
     "2026-12": {
       "closed_since": 0,
@@ -751,11 +751,11 @@
         "2026-12|EBB-KGL|2026-12-16T12:24|5X-KDP"
       ],
       "parked": 2,
-      "swept": "2026-12-18T07:00:29Z"
+      "swept": "2026-12-19T06:47:52Z"
     }
   },
   "reach": {
-    "at": "2026-12-18T07:00:24Z",
+    "at": "2026-12-19T06:47:42Z",
     "oldest_served": "2026-06-03T18:40:53Z"
   },
   "totals": {
@@ -765,6 +765,6 @@
     "out_of_range": 0,
     "parked": 2,
     "too_small": 146,
-    "updated": "2026-12-18T07:00:29Z"
+    "updated": "2026-12-19T06:47:52Z"
   }
 }
