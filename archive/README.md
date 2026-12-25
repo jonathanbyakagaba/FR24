@@ -13,8 +13,8 @@ does not. Nothing is shared between months except `reference/`.
 | September 2026 | 602 | 1,228 h 02 min | 980,202 | 17 | 137 | 32 | A338, B738, CRJ9 | [`2026-09/`](2026-09/) |
 | October 2026 | 629 | 1,332 h 42 min | 964,911 | 18 | 148 | 34 | A338, B738, CRJ9 | [`2026-10/`](2026-10/) |
 | November 2026 | 243 | 528 h 10 min | 260,589 | 19 | 66 | 8 | A338, B738, B788, CRJ9 | [`2026-11/`](2026-11/) |
-| December 2026 (to the 24th) | 537 | 944 h 48 min | 586,031 | 23 | 124 | 5 | A338, B738, B788, CRJ9 | [`2026-12/`](2026-12/) |
-| **total** | **3,697** | **7,628 h 23 min** | **5,667,280** | — | **909** | **149** | — | |
+| December 2026 (to the 25th) | 558 | 973 h 26 min | 607,832 | 23 | 129 | 5 | A338, B738, B788, CRJ9 | [`2026-12/`](2026-12/) |
+| **total** | **3,718** | **7,657 h 01 min** | **5,689,082** | — | **914** | **149** | — | |
 
 Kilometres are the flown distance summed from the track positions, complete
 tracks only, so they run a little under the true path. The totals row is computed
