@@ -1,16 +1,16 @@
 # Uganda Airlines — December 2026
 
 Flight log in [AeroRoutes](https://www.aeroroutes.com/) notation, rebuilt from the
-month's Flightradar24 track exports (`archive/2026-12/tracks/`, 762 files).
+month's Flightradar24 track exports (`archive/2026-12/tracks/`, 774 files).
 
 | field | value |
 |---|---|
 | operator | Uganda Airlines (UR / UGD) |
 | period | 01DEC26 – 31DEC26 |
-| flights | 680 |
-| airborne | 1,185 h 11 min |
-| distance flown | 749,801 km (complete tracks only) |
-| track coverage | 614 of 680 flights end to end |
+| flights | 691 |
+| airborne | 1,201 h 26 min |
+| distance flown | 762,374 km (complete tracks only) |
+| track coverage | 625 of 691 flights end to end |
 | city pairs | 44 directional / 24 undirected |
 | rotations | 160 (4 with an untracked hop) |
 | airframes | 5X-EQU, 5X-KDP, 5X-KOB, 5X-NIL, ET-AOU, ET-APL |
@@ -235,35 +235,35 @@ UR334 ZNZ1429 – 1507JRO CRJ9 357
 
 | route | flights | weekly | equipment | great-circle km | median air min |
 |---|---|---|---|---|---|
-| EBB-NBO | 76 | 7 | CRJ900 | 521 | 47 |
-| NBO-EBB | 76 | 7 | CRJ900 | 521 | 46 |
-| EBB-JUB | 33 | 7 | CRJ900 / 737-800 | 545 | 50 |
-| JUB-EBB | 33 | 7 | CRJ900 / 737-800 | 545 | 46 |
+| EBB-NBO | 77 | 7 | CRJ900 | 521 | 47 |
+| NBO-EBB | 77 | 7 | CRJ900 | 521 | 46 |
+| EBB-JUB | 34 | 7 | CRJ900 / 737-800 | 545 | 50 |
+| JUB-EBB | 34 | 7 | CRJ900 / 737-800 | 545 | 46 |
 | KGL-EBB | 31 | 7 | CRJ900 | 340 | 35 |
+| EBB-BJM | 31 | 7 | CRJ900 | 511 | 44 |
 | EBB-KGL | 30 | 7 | CRJ900 | 340 | 31 |
-| EBB-BJM | 30 | 7 | CRJ900 | 511 | 44 |
-| BJM-EBB | 29 | 7 | CRJ900 | 511 | 50 |
+| BJM-EBB | 30 | 7 | CRJ900 | 511 | 50 |
 | EBB-DAR | 29 | 7 | CRJ900 | 1074 | 86 |
 | DAR-EBB | 28 | 7 | CRJ900 | 1074 | 87 |
 | JNB-EBB | 23 | 5 | 737-800 / CRJ900 / A330-800 | 2946 | 223 |
-| EBB-JNB | 21 | 7 | 737-800 / CRJ900 | 2946 | 240 |
+| EBB-JNB | 22 | 7 | 737-800 / CRJ900 | 2946 | 239 |
 | EBB-MGQ | 17 | 4 | CRJ900 | 1447 | 124 |
+| MGQ-EBB | 17 | 4 | CRJ900 | 1447 | 117 |
 | LUN-HRE | 17 | 5 | 737-800 | 403 | 40 |
 | HRE-EBB | 17 | 5 | 737-800 | 2004 | 159 |
-| MGQ-EBB | 16 | 4 | CRJ900 | 1447 | 116 |
 | JRO-EBB | 15 | 4 | CRJ900 | 643 | 56 |
-| HRE-LUN | 14 | 4 | 737-800 | 403 | 44 |
+| HRE-LUN | 15 | 4 | 737-800 | 403 | 44 |
+| EBB-HRE | 14 | 5 | 737-800 | 2004 | 163 |
 | EBB-LGW | 13 | 3 | A330-800 | 6457 | 520 |
 | EBB-MBA | 13 | 3 | CRJ900 | 915 | 76 |
 | MBA-EBB | 13 | 3 | CRJ900 | 915 | 74 |
 | EBB-ZNZ | 13 | 3 | CRJ900 | 1025 | 83 |
 | ZNZ-JRO | 13 | 3 | CRJ900 | 391 | 37 |
-| EBB-HRE | 13 | 5 | 737-800 | 2004 | 164 |
 | LGW-EBB | 12 | 3 | A330-800 | 6457 | 474 |
 | EBB-LUN | 11 | 4 | 737-800 | 1765 | 142 |
+| LUN-EBB | 10 | 3 | 737-800 | 1765 | 140 |
 | EBB-BOM | 9 | 2 | A330-800 | 4890 | 363 |
 | BOM-EBB | 9 | 2 | A330-800 | 4890 | 363 |
-| LUN-EBB | 9 | 3 | 737-800 | 1765 | 140 |
 | ADD-DXB | 2 | 2 | B788 | 2519 | 212 |
 | DXB-ADD | 2 | 2 | B788 | 2519 | 252 |
 | EBB-LOS | 1 | 1 | 737-800 | 3312 | 255 |
@@ -310,7 +310,7 @@ ground — so the airport is shown and the sector is not claimed.
 
 ## Track coverage
 
-66 of the 680 flights have a track that covers only part of
+66 of the 691 flights have a track that covers only part of
 the flight: the export starts after take-off, stops in the cruise, or both.
 They are still logged — the flight happened and its days are not in doubt.
 The route comes from the flight record; the times come from the movement board's actual times (10 flights) and the board's scheduled times (54 flights) and the partial track itself (2 flights).

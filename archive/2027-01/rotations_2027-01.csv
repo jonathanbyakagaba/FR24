@@ -1,0 +1,3 @@
+rotation_id,registration,aircraft_type,first_takeoff_utc,last_landing_utc,chain,sectors,tracked_sectors,untracked_sectors,untracked_hops,complete,flight_numbers
+ET-APL-20270101,ET-APL,B738,2027-01-01T02:34:18Z,2027-01-01T09:45:00Z,JNB–EBB–JNB,2,2,0,,yes,UR713 UR710
+5X-EQU-20270101,5X-EQU,CRJ9,2027-01-01T05:48:46Z,2027-01-01T11:25:00Z,EBB–MBA–EBB,2,2,0,,yes,UR342 UR343

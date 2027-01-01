@@ -1,0 +1,51 @@
+{
+  "month": "2027-01",
+  "generator": "work/fr24_tracks.py",
+  "flights_logged": 4,
+  "legs_dropped_outside_month": 0,
+  "exports_without_a_leg": [
+    "ET680-27475681.csv"
+  ],
+  "sources": [
+    {
+      "file": "ET680-27475681.csv",
+      "bytes": 60915,
+      "sha256": "0202ec4f3676137f14be1d9ae3731000007e004116fc62ce8d14ce74cdb9b75b",
+      "track_points": 748,
+      "flight_id_hex": "1127475681",
+      "legs_in_month": 0
+    },
+    {
+      "file": "UR342-27529563.csv",
+      "bytes": 35066,
+      "sha256": "63b7a5696bb74e47e5523ffd3ddce0a397acbf8938723fbc79bac68c04d5b4f4",
+      "track_points": 429,
+      "flight_id_hex": "1127529563",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR343-27545032.csv",
+      "bytes": 8692,
+      "sha256": "c1d788bcff3409d157c7357a36bebb5dac802b7cdb855f70804add116e620b6e",
+      "track_points": 105,
+      "flight_id_hex": "1127545032",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR710-27541576.csv",
+      "bytes": 14616,
+      "sha256": "d3c0b5dea5c3a2444756a141736d5e4edb7f6ca9247fe6d4184f89907764989d",
+      "track_points": 181,
+      "flight_id_hex": "1127541576",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR713-27510051.csv",
+      "bytes": 55916,
+      "sha256": "0bffbd8c15ac8c2567d41cc7f1d955cef57cdd76d82d59e1940b6d1e778af245",
+      "track_points": 687,
+      "flight_id_hex": "1127510051",
+      "legs_in_month": 1
+    }
+  ]
+}
