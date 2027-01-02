@@ -707,56 +707,56 @@
       "open": 0,
       "open_keys": [],
       "parked": 12,
-      "swept": "2027-01-01T08:47:11Z"
+      "swept": "2027-01-02T08:10:08Z"
     },
     "2026-07": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 25,
-      "swept": "2027-01-01T08:47:11Z"
+      "swept": "2027-01-02T08:10:08Z"
     },
     "2026-08": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 33,
-      "swept": "2027-01-01T08:47:11Z"
+      "swept": "2027-01-02T08:10:08Z"
     },
     "2026-09": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 31,
-      "swept": "2027-01-01T08:47:11Z"
+      "swept": "2027-01-02T08:10:08Z"
     },
     "2026-10": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 32,
-      "swept": "2027-01-01T08:47:11Z"
+      "swept": "2027-01-02T08:10:08Z"
     },
     "2026-11": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 4,
-      "swept": "2027-01-01T08:47:11Z"
+      "swept": "2027-01-02T08:10:08Z"
     },
     "2026-12": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 3,
-      "swept": "2027-01-01T08:47:11Z"
+      "swept": "2027-01-02T08:10:08Z"
     },
     "2027-01": {
       "closed_since": 0,
       "open": 0,
       "open_keys": [],
       "parked": 0,
-      "swept": "2027-01-01T08:47:11Z"
+      "swept": "2027-01-02T08:10:08Z"
     }
   },
   "reach": {
@@ -770,6 +770,6 @@
     "out_of_range": 0,
     "parked": 140,
     "too_small": 8,
-    "updated": "2027-01-01T08:47:11Z"
+    "updated": "2027-01-02T08:10:08Z"
   }
 }

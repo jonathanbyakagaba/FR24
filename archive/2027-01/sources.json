@@ -1,12 +1,30 @@
 {
   "month": "2027-01",
   "generator": "work/fr24_tracks.py",
-  "flights_logged": 4,
+  "flights_logged": 25,
   "legs_dropped_outside_month": 0,
   "exports_without_a_leg": [
-    "ET680-27475681.csv"
+    "ET680-27475681.csv",
+    "ET681-27545309.csv",
+    "UR724-27712097.csv"
   ],
   "sources": [
+    {
+      "file": "ET600-27630125.csv",
+      "bytes": 45907,
+      "sha256": "16cca2b5f3ea795947b0c9891d33c08334bb55e69a1e693f3258e5ff599f5fff",
+      "track_points": 561,
+      "flight_id_hex": "1127630125",
+      "legs_in_month": 1
+    },
+    {
+      "file": "ET601-27690924.csv",
+      "bytes": 77648,
+      "sha256": "c80eaedf4490b528bee6f6ce4cf925304ca0b3e17a16bcd21a3d0e668cb5d43b",
+      "track_points": 940,
+      "flight_id_hex": "1127690924",
+      "legs_in_month": 1
+    },
     {
       "file": "ET680-27475681.csv",
       "bytes": 60915,
@@ -14,6 +32,102 @@
       "track_points": 748,
       "flight_id_hex": "1127475681",
       "legs_in_month": 0
+    },
+    {
+      "file": "ET681-27545309.csv",
+      "bytes": 53281,
+      "sha256": "9e764ce334b2d94d0845f2e39be9ad80c470ba9aad5259e2fdd37a261af756ea",
+      "track_points": 648,
+      "flight_id_hex": "1127545309",
+      "legs_in_month": 0
+    },
+    {
+      "file": "UR110-27547397.csv",
+      "bytes": 94628,
+      "sha256": "6327813bf71c696832f9d047f442c6f3196b8bc8236cea5593473452b335107e",
+      "track_points": 1173,
+      "flight_id_hex": "1127547397",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR111-27639475.csv",
+      "bytes": 61843,
+      "sha256": "fdaa21103e8970aff352df3ac4dbc65ba820b507a3559c74164ac025bdd8ce6a",
+      "track_points": 763,
+      "flight_id_hex": "1127639475",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR122-27569506.csv",
+      "bytes": 24805,
+      "sha256": "926473fbed768a1243a09fb4efe4e5bceb0f8eb10ef6495a378de94747fc104d",
+      "track_points": 306,
+      "flight_id_hex": "1127569506",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR123-27583962.csv",
+      "bytes": 18690,
+      "sha256": "6b63362166dd9fc61d11629892e138bf06cbcb7294bc6a93d106568438396b6d",
+      "track_points": 231,
+      "flight_id_hex": "1127583962",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR200-27699891.csv",
+      "bytes": 22503,
+      "sha256": "72cd4a2af13a43bde399fa3fd95de804b7d8554d4276f862d8d6e0dd48736fd6",
+      "track_points": 276,
+      "flight_id_hex": "1127699891",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR201-27711686.csv",
+      "bytes": 22277,
+      "sha256": "d8ce8e81166232abf86900fadab8720a8f05c1acab63f16f3c274bdf726d620d",
+      "track_points": 274,
+      "flight_id_hex": "1127711686",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR204-27624182.csv",
+      "bytes": 17797,
+      "sha256": "6d146a57a81bb63edc89a737e38a8751ad46b353002505ba7bf28023d4b62d2d",
+      "track_points": 219,
+      "flight_id_hex": "1127624182",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR205-27640337.csv",
+      "bytes": 21185,
+      "sha256": "714a0a8f2d77fafbc3257070ec17bd36b9d1a905913cb56f97c79feef04c651d",
+      "track_points": 260,
+      "flight_id_hex": "1127640337",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR334-27549772.csv",
+      "bytes": 30659,
+      "sha256": "9de9b2b916963157b7df79c211f58595c9bd1465326ec357e0e78efc6b46b952",
+      "track_points": 374,
+      "flight_id_hex": "1127549772",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR334-27565890.csv",
+      "bytes": 17831,
+      "sha256": "95bed0f02b5113ea3cefa254e48e2dd7261b8fe7e90466a6a3383c137ce44340",
+      "track_points": 217,
+      "flight_id_hex": "1127565890",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR334-27578230.csv",
+      "bytes": 20065,
+      "sha256": "9333758c63c0b6e58ac237ccffb0ebaa5a6f10b5f158c78b7c34e2bd61afa00c",
+      "track_points": 244,
+      "flight_id_hex": "1127578230",
+      "legs_in_month": 1
     },
     {
       "file": "UR342-27529563.csv",
@@ -32,11 +146,51 @@
       "legs_in_month": 1
     },
     {
+      "file": "UR382-27701373.csv",
+      "bytes": 24384,
+      "sha256": "d4dc09b2a7c8002fb7c2bd7610bbf26aadd2a59a64902e0dc37207ee2d8b2213",
+      "track_points": 298,
+      "flight_id_hex": "1127701373",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR383-27715032.csv",
+      "bytes": 10966,
+      "sha256": "14aacbbc4a7124588ea49297dc1e631f118b2cebb0904f25b2eedf2eab9d2226",
+      "track_points": 134,
+      "flight_id_hex": "1127715032",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR520-27681351.csv",
+      "bytes": 34501,
+      "sha256": "8b96458285a1293d97b191e4a9ee0877f48fb5991867502bb9b22e2cd62b8f1e",
+      "track_points": 426,
+      "flight_id_hex": "1127681351",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR521-27701498.csv",
+      "bytes": 38489,
+      "sha256": "1c22e4b626d1fe408ceeb254afe46b15c3108baeda2900fdc2999f1c5ec3c692",
+      "track_points": 473,
+      "flight_id_hex": "1127701498",
+      "legs_in_month": 1
+    },
+    {
       "file": "UR710-27541576.csv",
       "bytes": 14616,
       "sha256": "d3c0b5dea5c3a2444756a141736d5e4edb7f6ca9247fe6d4184f89907764989d",
       "track_points": 181,
       "flight_id_hex": "1127541576",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR711-27577059.csv",
+      "bytes": 74720,
+      "sha256": "6e2319ddd72dec9e06fe69834df4b696d8f39617799c65c995e385b9b4b7e405",
+      "track_points": 916,
+      "flight_id_hex": "1127577059",
       "legs_in_month": 1
     },
     {
@@ -46,6 +200,38 @@
       "track_points": 687,
       "flight_id_hex": "1127510051",
       "legs_in_month": 1
+    },
+    {
+      "file": "UR720-27627778.csv",
+      "bytes": 32738,
+      "sha256": "6a9fa4254764bbb3a2610368e31c3beac486899edb9554e68d6dea49310602d1",
+      "track_points": 400,
+      "flight_id_hex": "1127627778",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR720-27655394.csv",
+      "bytes": 19766,
+      "sha256": "d2855215a7cea99d4da7496ea501c838f1965ac90bb67417ec9f04c8b7eca16d",
+      "track_points": 239,
+      "flight_id_hex": "1127655394",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR720-27671022.csv",
+      "bytes": 38282,
+      "sha256": "39d048e79ecd24eb561461154c37f3e0aadefc99a702480692b19e2bc1a39297",
+      "track_points": 473,
+      "flight_id_hex": "1127671022",
+      "legs_in_month": 1
+    },
+    {
+      "file": "UR724-27712097.csv",
+      "bytes": 11327,
+      "sha256": "c69549b2411a57b0f2630a55479fb54ce41d95238c4fa70b4d10368bfead4239",
+      "track_points": 140,
+      "flight_id_hex": "1127712097",
+      "legs_in_month": 0
     }
   ]
 }
